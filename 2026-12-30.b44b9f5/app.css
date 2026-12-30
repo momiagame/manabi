@@ -1,0 +1,768 @@
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Basic-Latin.woff2) format("woff2");
+  unicode-range: U+20-7E;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Latin-1-Supplement.woff2) format("woff2");
+  unicode-range: U+B0, U+B2-B3, U+D7, U+F7;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Greek-and-Coptic.woff2) format("woff2");
+  unicode-range: U+3C0;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.General-Punctuation.woff2) format("woff2");
+  unicode-range: U+2014, U+2026;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Superscripts-and-Subscripts.woff2) format("woff2");
+  unicode-range: U+2074;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Arrows.woff2) format("woff2");
+  unicode-range: U+2191-2192;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Enclosed-Alphanumerics.woff2) format("woff2");
+  unicode-range: U+2460-2467;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Geometric-Shapes.woff2) format("woff2");
+  unicode-range: U+25B3, U+25CB;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Symbols-and-Punctuation.woff2) format("woff2");
+  unicode-range: U+3000-3002, U+3005, U+300C-3011, U+301C;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Hiragana.woff2) format("woff2");
+  unicode-range: U+3042, U+3044, U+3046, U+3048, U+304A-3061, U+3063-308D, U+308F, U+3092-3093;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Katakana.woff2) format("woff2");
+  unicode-range: U+30A1-30A2, U+30A4, U+30A6-30C1, U+30C3-30C4, U+30C6-30CB, U+30CD-30E5, U+30E7, U+30E9-30ED, U+30F3, U+30FB-30FC;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-001.woff2) format("woff2");
+  unicode-range: U+4E00-4E01, U+4E03, U+4E07-4E0B, U+4E0D, U+4E16, U+4E18, U+4E21, U+4E26, U+4E2D, U+4E38, U+4E3B, U+4E57, U+4E5D, U+4E73, U+4E7E, U+4E86, U+4E88, U+4E8B-4E8C, U+4E94-4E95, U+4EA4, U+4EBA, U+4ECA-4ECB, U+4ED5, U+4ED8, U+4EE3, U+4EE5, U+4EF2, U+4EF6, U+4EFB, U+4F11, U+4F1A, U+4F1D, U+4F38, U+4F3C, U+4F4D-4F50, U+4F53, U+4F55, U+4F59, U+4F5C, U+4F7F, U+4F8B, U+4FA1, U+4FBF, U+4FC2, U+4FDD, U+4FE1, U+4FEE, U+4FF3, U+5009, U+500B, U+500D, U+5012, U+501F, U+5024, U+505C, U+5065, U+5074-5075, U+5099, U+50CD, U+50CF, U+50DA, U+5100, U+512A, U+5143-5145, U+5148-5149, U+5165, U+5168, U+516B-516C, U+5171, U+5177-5178, U+5185-5186, U+518A, U+5199, U+51AC, U+51B7, U+51CD, U+51FA, U+5206-5207, U+5217, U+521D;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-002.woff2) format("woff2");
+  unicode-range: U+5224-5225, U+5229, U+5236-5238, U+523B, U+524D, U+5264, U+5272, U+5287, U+529B, U+52A0, U+52A9, U+52B4, U+52C9, U+52D5, U+52D9, U+52DD, U+52DF, U+52E4, U+5305, U+5316-5317, U+533A-533B, U+5341, U+5343, U+5348, U+534A, U+5352-5354, U+5357-5358, U+535A, U+5360, U+5370-5371, U+5375, U+539A, U+539F, U+53B3, U+53BB, U+53C2, U+53CB-53CE, U+53D4, U+53D6-53D7, U+53E3-53E5, U+53EF-53F0, U+53F2-53F3, U+53F7-53F8, U+5404, U+5408, U+540C-540D, U+5411, U+542B, U+5438-5439, U+544A, U+5468, U+5473, U+547C, U+548C, U+54B2, U+54C1, U+54E1, U+5531, U+5546, U+554F, U+559C, U+55AB, U+55B6;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-003.woff2) format("woff2");
+  unicode-range: U+5668, U+56DB, U+56DE, U+56E0, U+56E3, U+56F0, U+56F3, U+56FA, U+56FD, U+5712, U+571F, U+5727, U+5730, U+5742, U+5747, U+574A, U+5782, U+578B, U+57CE, U+5802, U+5831, U+5834, U+5857, U+5869, U+587E, U+5883, U+5897, U+58C1, U+58C7, U+58EB, U+58F0, U+58F2, U+5909, U+590F, U+5915-5916, U+591A, U+591C, U+5922, U+5927, U+5929-592B, U+592E, U+5931, U+594F, U+5965, U+5973, U+597D, U+59B9, U+59C9, U+59CB, U+59D4, U+59FF, U+5A01, U+5A18, U+5A5A;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-004.woff2) format("woff2");
+  unicode-range: U+5B50, U+5B57-5B58, U+5B63, U+5B66, U+5B6B, U+5B85, U+5B87-5B89, U+5B8C, U+5B99-5B9A, U+5B9D, U+5B9F, U+5BA2-5BA4, U+5BB3, U+5BB6, U+5BB9, U+5BBF, U+5BC4, U+5BC6, U+5BD2, U+5BDD, U+5BDF, U+5BE9, U+5BEE, U+5BFE, U+5C01, U+5C06, U+5C0E-5C0F, U+5C11, U+5C40, U+5C45, U+5C4A-5C4B, U+5C55, U+5C5E, U+5C71, U+5CA1, U+5CB8, U+5CF6, U+5DDD, U+5DE3, U+5DE5-5DE6, U+5DEE, U+5DFB, U+5E02-5E03, U+5E0C, U+5E2B, U+5E2D, U+5E2F-5E30, U+5E33, U+5E38, U+5E72-5E74, U+5E79, U+5E7C, U+5E83, U+5E8A, U+5E8F, U+5E95, U+5E97, U+5EA6-5EA7, U+5EAB, U+5EAD, U+5EB7, U+5EF6;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-005.woff2) format("woff2");
+  unicode-range: U+5EFA, U+5F01, U+5F0F, U+5F15, U+5F1F, U+5F27, U+5F31, U+5F35, U+5F37, U+5F53, U+5F62, U+5F69, U+5F71, U+5F79, U+5F80, U+5F84-5F85, U+5F8B-5F8C, U+5F92, U+5F97, U+5FA9-5FAA, U+5FB4, U+5FC3, U+5FC5, U+5FD8, U+5FDC, U+5FF5, U+6012, U+601D, U+6025, U+6027, U+6050, U+606F, U+60AA, U+60B2, U+60C5, U+60F3, U+610F, U+611F, U+6163, U+61A9, U+61D0, U+6210, U+6226, U+6238, U+623B, U+623F-6240, U+624B, U+624D, U+6253, U+6255, U+6280, U+6295, U+6298, U+629C, U+629E, U+62BC, U+62C5, U+62E0-62E1, U+62FE, U+6301, U+6307, U+6319, U+632F;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-006.woff2) format("woff2");
+  unicode-range: U+6368, U+6383, U+6388, U+63A2, U+63A5, U+63A8, U+63B2, U+63D0, U+63DB, U+63EE, U+6483, U+64AE, U+64CD, U+652F, U+6539, U+653B, U+653E, U+6545, U+6551, U+6557, U+6559, U+6563, U+6570, U+6574-6575, U+6577, U+6587, U+6599, U+65AD, U+65B0, U+65B9, U+65BD, U+65C5, U+65CF, U+65D7, U+65E5, U+65E9, U+660E, U+6614, U+661F-6620, U+6625, U+6628, U+663C, U+6642, U+6669, U+666F, U+6674, U+6676, U+6691, U+6696-6697, U+66AE, U+66DC, U+66F2, U+66F4, U+66F8, U+66FF-6700, U+6708-6709, U+670D, U+671B, U+671D, U+671F, U+6728, U+672A-672D, U+673A, U+6750-6751, U+675F, U+6761, U+6765, U+676F, U+6771, U+677E-677F;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-007.woff2) format("woff2");
+  unicode-range: U+6797, U+679A, U+679C, U+67F1, U+67F5, U+67FB, U+6804, U+6821, U+6839, U+683C, U+6841, U+6848, U+685C, U+6885, U+68A8, U+68B0, U+68CB, U+68D2, U+68DA, U+68EE, U+6905, U+690D, U+691C, U+696D, U+697D, U+69CB, U+69D8, U+69FD, U+6A19, U+6A29-6A2A, U+6A4B, U+6A5F, U+6B20-6B21, U+6B32, U+6B4C, U+6B53, U+6B62-6B63, U+6B69, U+6B6F, U+6B73-6B74, U+6B8B, U+6BB5, U+6BCD-6BCE, U+6BD4, U+6BDB;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-008.woff2) format("woff2");
+  unicode-range: U+6C11, U+6C17, U+6C34, U+6C37, U+6C41-6C42, U+6C60, U+6C7A, U+6C96, U+6CB9, U+6CBB, U+6CC9-6CCA, U+6CD5, U+6CE2-6CE3, U+6CE8, U+6CF3, U+6D17, U+6D3B, U+6D41, U+6D5C, U+6D6E, U+6D77, U+6D88, U+6D99, U+6DF1, U+6DF7, U+6DFB, U+6E05, U+6E0B, U+6E1B, U+6E21, U+6E29, U+6E2C, U+6E2F, U+6E56, U+6E6F, U+6E80, U+6E96, U+6EB6, U+6EDE, U+6F01, U+6F14, U+6F22, U+6F2B, U+6FC3;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-009.woff2) format("woff2");
+  unicode-range: U+706B, U+706F-7070, U+707D, U+708A, U+70B9, U+7121, U+7136, U+713C, U+7167, U+719F, U+71B1, U+71C3, U+71E5, U+7236, U+7247-7248, U+725B, U+7267, U+7269, U+7279, U+72AC, U+72AF, U+72B6, U+732B, U+732E, U+7384, U+7387, U+7389, U+73ED, U+73FE, U+7403, U+7406;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-010.woff2) format("woff2");
+  unicode-range: U+74B0, U+7518, U+751F, U+7523, U+7528, U+7530-7531, U+7533, U+7537, U+753A-753B, U+7551, U+7559, U+756A, U+7591, U+75C5, U+75C7, U+75DB, U+767A-767B, U+767D-767E, U+7684, U+76AE, U+76BF, U+76DB, U+76E3-76E4, U+76EE, U+76F4, U+76F8, U+7701, U+770B-770C, U+771F-7720, U+773C, U+7740, U+7763, U+77E2, U+77E5, U+77ED, U+77F3, U+7802, U+7814, U+7834, U+78BA, U+78C1;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-011.woff2) format("woff2");
+  unicode-range: U+793A, U+793C, U+793E, U+7956, U+795D-795E, U+796D, U+7981, U+798F, U+79C1, U+79CB, U+79D1-79D2, U+79D8, U+79F0, U+79FB, U+7A0B, U+7A2E, U+7A3F, U+7A4D, U+7A74, U+7A76, U+7A7A, U+7A93, U+7ACB, U+7ADC, U+7AE0, U+7AEF, U+7B11, U+7B1B, U+7B2C, U+7B46, U+7B49, U+7B4B, U+7B52, U+7B54, U+7B97, U+7BA1, U+7BB1, U+7BC0, U+7C21, U+7C3F, U+7C73, U+7C89, U+7C97, U+7CD6, U+7D04-7D05, U+7D0D, U+7D19-7D1A, U+7D20, U+7D30, U+7D39, U+7D42, U+7D44, U+7D4C, U+7D50;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-012.woff2) format("woff2");
+  unicode-range: U+7D61, U+7D66, U+7D71, U+7D75-7D76, U+7D9A, U+7DB2, U+7DCF, U+7DD1, U+7DDA, U+7DF4, U+7E26, U+7E2E, U+7F36, U+7F6E, U+7F72, U+7F8E, U+7FBD, U+7FD2, U+8003, U+8005, U+8033, U+805E, U+8077, U+8089, U+809D, U+80A5, U+80A9, U+80B2, U+80CC, U+80FD, U+811A, U+8155, U+8170;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-013.woff2) format("woff2");
+  unicode-range: U+81EA, U+820E, U+8217, U+822C, U+8239, U+8272, U+82B1, U+82B8, U+82BD, U+82E5-82E6, U+82F1, U+8336, U+8352, U+8377, U+83D3, U+83DC, U+843D, U+8449, U+8535, U+85AC, U+866B;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-014.woff2) format("woff2");
+  unicode-range: U+8679, U+86C7, U+8840, U+884C, U+8853, U+8857, U+8863, U+8868, U+888B, U+88AB, U+88C5, U+88CF, U+88DC, U+88FD, U+897F, U+8981, U+898B, U+899A, U+89A7, U+89AA, U+89B3, U+89D2, U+89E3, U+8A00, U+8A08, U+8A18, U+8A2D, U+8A31, U+8A34, U+8A3A, U+8A3C, U+8A55, U+8A5E, U+8A66, U+8A69, U+8A71, U+8A73, U+8A8C, U+8A95, U+8A9E, U+8AA4, U+8AAC-8AAD, U+8AB2, U+8ABF, U+8AC7, U+8ACB, U+8AD6;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-015.woff2) format("woff2");
+  unicode-range: U+8B0E, U+8B1B, U+8B58, U+8B5C, U+8B66, U+8B70, U+8B77, U+8C37, U+8C46, U+8C61, U+8C9D, U+8CA0-8CA1, U+8CA8-8CA9, U+8CAC, U+8CAF, U+8CB7-8CB8, U+8CBB-8CBC, U+8CC0, U+8CC3, U+8CC7, U+8CDE, U+8CEA, U+8D64, U+8D70, U+8D77, U+8D8A, U+8DB3, U+8DEF, U+8E8D, U+8EAB, U+8ECA, U+8ED2, U+8EE2, U+8EF8, U+8EFD, U+8F29-8F2A;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-016.woff2) format("woff2");
+  unicode-range: U+8F9B, U+8F9E, U+8FB2, U+8FBA, U+8FBC, U+8FCE, U+8FD1, U+8FD4, U+8FF7, U+8FFD, U+9001, U+9006, U+900F, U+9014, U+901A, U+901F, U+9023, U+9031-9032, U+9045, U+904A-904B, U+904E, U+9053-9055, U+9060, U+9078, U+90E8, U+90F5, U+90F7, U+90FD, U+914D, U+91CD-91CF, U+91D1, U+91DD, U+9234, U+9244, U+925B, U+9280, U+92AD, U+9310, U+9332;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-017.woff2) format("woff2");
+  unicode-range: U+93E1, U+9451, U+9577, U+9580, U+9589, U+958B, U+9593, U+95A2, U+9632, U+964D, U+9650, U+9662, U+9678, U+967D, U+968E, U+969C, U+96C6, U+96D1, U+96E2-96E3, U+96E8, U+96EA, U+96F2, U+96F7, U+96FB, U+9707, U+9752, U+9759, U+9762, U+9774;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-018.woff2) format("woff2");
+  unicode-range: U+97F3, U+9806, U+9810, U+9818, U+982D, U+983C, U+984C-984D, U+9854, U+9858, U+985E, U+98A8, U+98DB, U+98DF, U+98EF, U+98F2, U+98FC, U+990A, U+9928, U+9996, U+9999, U+99AC, U+99C5, U+99D0, U+99D2, U+9A13, U+9AD8, U+9AEA, U+9B5A, U+9BAE;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.CJK-Unified-Ideographs-019.woff2) format("woff2");
+  unicode-range: U+9CE5, U+9CF4, U+9D8F, U+9EA6, U+9EC4, U+9ED2, U+9F13, U+9F3B;
+}
+@font-face {
+  font-family: "Fusion Pixel 12px Proportional Japanese";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Fusion-Pixel-12px-Proportional-Japanese.Halfwidth-and-Fullwidth-Forms.woff2) format("woff2");
+  unicode-range: U+FF01, U+FF05, U+FF08-FF09, U+FF0B, U+FF1A, U+FF1D, U+FF1F;
+}
+:root{
+  --bg:#f6f6f4; --card:#ffffff; --ink:#1d1d1f; --sub:#6b6b70; --line:#e2e2df;
+  --accent:#2f6fde; --accent-soft:#dbe6fb; --ok:#1f9d63; --ng:#6b6b70; --bar:#4b5563; --gain:#2f6fde;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+  -webkit-text-size-adjust:100%;}
+body{min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.wrap{max-width:720px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom))}
+h2{font-size:15px;color:var(--sub);font-weight:600;margin:24px 0 8px}
+.primary{display:block;width:100%;padding:18px;border:0;border-radius:14px;background:var(--accent);color:#fff;font-size:20px;font-weight:700}
+.subj+.subj{margin-top:12px}
+.ghost{padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:16px}
+.ta-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+@media (max-width:520px){.ta-grid{grid-template-columns:repeat(3,1fr)}}
+.ta-btn{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 4px;text-align:center}
+.ta-btn .op{font-size:24px;font-weight:700;display:block}
+.ta-btn .nm{font-size:12px;color:var(--sub);display:block;margin-top:2px}
+.ta-btn .best{font-size:13px;display:block;margin-top:6px;font-variant-numeric:tabular-nums}
+.warn{font-size:14px;background:#ececea;color:var(--ink);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.card,.tk-pick{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+/* 棒グラフ */
+.grp{margin:0 0 10px}
+.grp-name{font-size:13px;font-weight:700;margin:4px 0 4px}
+/* 単元名はいちばん長い17字が入る18字分。狭い幅では名前を上の段に置く。高さは数値で決め、書体が違っても変わらない */
+.row{display:grid;grid-template-columns:18em 4.5em 1fr 3em;align-items:center;gap:0 8px;height:24px;font-size:13px}
+@media (max-width:520px){
+  .row{grid-template:16px 12px / 4.5em 1fr 3em;align-content:center;height:40px}
+  .row .lb{grid-column:1/-1}
+  html.skin-dot .row{grid-template-rows:17px 15px;height:42px}
+}
+.row .lv{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row .lv.up{color:var(--accent)}
+.row .lb{white-space:nowrap;color:#333}
+.row .track{height:10px;background:#efefec;border-radius:5px;overflow:hidden;display:flex}
+.row .seg{height:100%;background:var(--bar)}
+.row .seg.gain{background:var(--gain)}
+.row .v{font-size:12px;text-align:right;font-variant-numeric:tabular-nums;color:var(--sub)}
+.legend{font-size:12px;color:var(--sub);display:flex;gap:12px;margin:0 0 8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+/* 数学の画面と出題画面の、いちばん上の段 */
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.top h1{margin:0;font-size:20px}
+.top .info{font-size:15px;color:var(--sub);font-variant-numeric:tabular-nums}
+.top .pid{font-size:.6em;opacity:.6;margin-right:.8em}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 16px;min-height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.q .text{font-size:17px;line-height:1.7;align-self:stretch}
+.expr{font-size:30px;display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:6px;font-variant-numeric:tabular-nums}
+.box{min-width:1.6em;height:1.5em;padding:0 .2em;border:2px solid #b9b9b5;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;background:#fff}
+.box.focus{border-color:var(--accent);background:var(--accent-soft)}
+.box.ok{border-color:var(--ok)}
+.box.ng{border-color:var(--ng);animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.frac{display:inline-flex;flex-direction:column;align-items:center;line-height:1.1;font-size:.8em}
+.frac>span{padding:0 .15em}
+.frac>span:first-child{border-bottom:2px solid var(--ink)}
+.frac .box{height:1.3em;min-width:1.4em}
+svg.fig{width:100%;max-width:340px;height:auto}
+/* 式にならない型の不正解：答えの三角形・辺・面に色 */
+svg.fig .hl{stroke:var(--accent);stroke-width:4px}
+svg.fig polygon.hl,svg.fig .hlf{fill:var(--accent-soft)}
+svg.fig text.halo{paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round}
+.fb{min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:10px 0}
+.fb .msg{font-size:18px;font-weight:700}
+.fb .msg.ok{color:var(--ok)} .fb .msg.ng{color:var(--ng)}
+.fb .sol{font-size:17px;margin-top:6px;font-variant-numeric:tabular-nums}
+.exp{font-size:30px;font-weight:800;color:var(--accent);display:inline-block}
+.exp.pop{animation:pop .5s ease}
+@keyframes pop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.25);opacity:1}100%{transform:scale(1)}}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.key{height:58px;border:1px solid var(--line);background:var(--card);border-radius:12px;font-size:24px;font-weight:600}
+.key:active{background:#ececea}
+.key.op{background:#f0f2f6}
+.key.go{background:var(--accent);color:#fff;border-color:var(--accent);font-size:18px;grid-column:1/-1}
+.key.wide{grid-column:span 2}
+@media (min-width:700px){.key{height:68px}}
+.big{font-size:44px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;margin:16px 0 4px}
+.center{text-align:center}
+.btns{display:flex;gap:8px;margin-top:16px}
+.btns>*{flex:1}
+.stat{display:flex;justify-content:center;gap:28px;margin:8px 0 4px}
+.stat div{text-align:center}
+.stat b{display:block;font-size:30px;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--sub)}
+.ta-name{color:var(--sub);margin-top:16px}
+.ta-cmp{font-size:17px;font-weight:700;color:var(--accent);min-height:1.5em}
+/* 見た目の切り替え */
+.skins{display:flex;gap:8px}
+.skins>*{flex:1;min-height:48px;padding-left:4px;padding-right:4px;white-space:nowrap}
+@media (max-width:520px){.skin-btn{font-size:14px}}
+.skin-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+
+/* ===== ドット（値は同じ材料のとおり。書体は12pxの倍数） ===== */
+html.skin-dot{--bg:#5e4029;--card:#efe3c6;--ink:#2a1d12;--sub:#6b5a45;--line:#1A2464; --accent:#4f8a30;--accent-soft:#ffd86b;--ok:#3f7d2a;--ng:#6f6f6f;--bar:#5d9b3a;--gain:#f2c94c;}
+html.skin-dot, html.skin-dot body{font-family:"Fusion Pixel 12px Proportional Japanese",monospace;-webkit-font-smoothing:none;color:#f4ead2;text-shadow:2px 0 0 #2a1d12,-2px 0 0 #2a1d12,0 2px 0 #2a1d12,0 -2px 0 #2a1d12;background:#6b4a31 var(--tex-dirt);background-size:48px 48px;image-rendering:pixelated;letter-spacing:.02em}
+html.skin-dot h2{color:#f4ead2;font-weight:400;font-size:24px}
+html.skin-dot .primary{background:#5d9b3a;color:#fff;border:2px solid #1A2464;border-radius:0;font-weight:400;font-size:22px;text-shadow:2px 2px 0 #2c4a1a}
+html.skin-dot .primary:active, html.skin-dot .ta-btn:active, html.skin-dot .key:active, html.skin-dot .ghost:active{background:#ffd86b!important;color:#2a1d12!important;text-shadow:none}
+html.skin-dot .ghost{background:#efe3c6;border:2px solid #1A2464;border-radius:0}
+html.skin-dot .ta-btn{background:#efe3c6;border:2px solid #1A2464;border-radius:0}
+html.skin-dot .ta-btn .op{font-weight:400}
+html.skin-dot .card, html.skin-dot .tk-pick{background:#efe3c6;border:3px solid #2a1d12;border-radius:0}
+html.skin-dot .grp-name{font-weight:400;font-size:14px;color:#2a1d12}
+html.skin-dot .grp-name::before{content:"";display:inline-block;width:8px;height:8px;background:#5d9b3a;border:1px solid #2a1d12;margin-right:6px;vertical-align:0}
+html.skin-dot .row .lv{font-weight:400}
+html.skin-dot .row .lv.up{color:#9a6b00}
+html.skin-dot .row .lb{color:#2a1d12}
+html.skin-dot .row .track{height:15px;background:#3d3d3d var(--tex-stone);background-size:48px 48px;border:3px solid #2a1d12;border-radius:0}
+html.skin-dot .row .seg{background:#5d9b3a var(--tex-grass);background-size:48px 48px}
+html.skin-dot .row .seg.gain{background:#f2c94c var(--tex-gold);background-size:48px 48px}
+html.skin-dot .legend i{border-radius:0}
+html.skin-dot .top .info{font-size:24px;color:#f4ead2}
+html.skin-dot .q{background:#efe3c6;border:3px solid #2a1d12;border-radius:0}
+html.skin-dot .expr{font-size:36px}
+html.skin-dot .box{border:2px solid #2a1d12;border-radius:0;background:#fffaf0}
+html.skin-dot .box.focus{border-color:#1A2464;background:#ffd86b}
+html.skin-dot .box.ok{border-color:#3f7d2a;background:#dcefcf}
+html.skin-dot .box.ng{border-color:#6f6f6f;background:#d6d6d6}
+html.skin-dot .frac>span:first-child{border-bottom-color:#2a1d12}
+html.skin-dot .fb{background:#efe3c6;border:3px solid #2a1d12;padding:8px}
+html.skin-dot .fb .msg{font-weight:400}
+html.skin-dot .exp{color:#f2c94c;font-weight:400;text-shadow:2px 0 0 #2a1d12,-2px 0 0 #2a1d12,0 2px 0 #2a1d12,0 -2px 0 #2a1d12}
+html.skin-dot .key{background:#efe3c6;border:2px solid #1A2464;border-radius:0;font-weight:400}
+html.skin-dot .key.op{background:#b8b8b8}
+html.skin-dot .key.go{background:#5d9b3a;color:#fff;border-color:#1A2464}
+html.skin-dot .big{font-weight:400;font-size:48px;color:#f4ead2;text-shadow:3px 0 0 #2a1d12,-3px 0 0 #2a1d12,0 3px 0 #2a1d12,0 -3px 0 #2a1d12}
+html.skin-dot .stat b{font-weight:400}
+html.skin-dot .warn{background:#d6d6d6;color:#2a1d12;border-radius:0}
+html.skin-dot .card, html.skin-dot .tk-pick, html.skin-dot .q, html.skin-dot .fb, html.skin-dot .key, html.skin-dot .ta-btn, html.skin-dot .ghost, html.skin-dot .warn, html.skin-dot .box{color:#2a1d12;text-shadow:none}
+html.skin-dot .primary{text-shadow:2px 2px 0 #2c4a1a}
+html.skin-dot .key.go{text-shadow:2px 2px 0 #2c4a1a}
+html.skin-dot .stat span{color:#f4ead2}
+html.skin-dot .row{font-size:12px}
+html.skin-dot .grp-name{font-size:12px}
+html.skin-dot .ta-btn .op{font-size:24px}
+html.skin-dot .ta-btn .nm, html.skin-dot .ta-btn .best{font-size:12px}
+html.skin-dot .key{font-size:24px}
+html.skin-dot .key.go{font-size:24px}
+html.skin-dot .primary{font-size:24px}
+html.skin-dot .q .text{font-size:24px;line-height:1.5}
+html.skin-dot .fb .msg{font-size:24px}
+html.skin-dot .fb .sol{font-size:24px}
+html.skin-dot .exp{font-size:36px}
+html.skin-dot .stat b{font-size:36px}
+html.skin-dot .stat span{font-size:12px}
+html.skin-dot .legend{font-size:12px}
+html.skin-dot .exp{text-shadow:3px 0 0 #2a1d12,-3px 0 0 #2a1d12,0 3px 0 #2a1d12,0 -3px 0 #2a1d12}
+/* ドット：足した分（材料が触れていない字を12pxの倍数に揃える。土の上にじかに載る字は明るい色＋濃い縁取り） */
+html.skin-dot body{font-size:12px}
+html.skin-dot .ghost, html.skin-dot .warn{font-size:12px}
+html.skin-dot .ta-btn .op span{font-size:12px!important}
+html.skin-dot .q .expr{font-size:36px!important}
+html.skin-dot .frac{font-size:24px}
+html.skin-dot .btns .primary{font-size:24px!important}
+html.skin-dot .ta-name{color:#f4ead2}
+html.skin-dot .ta-cmp{font-size:24px;font-weight:400;color:#f2c94c}
+html.skin-dot svg.fig text{font-family:sans-serif}
+html.skin-dot .top h1{font-size:24px;font-weight:400}
+html.skin-dot .skin-btn.on{background:#5d9b3a;color:#fff;text-shadow:1px 1px 0 #2c4a1a}
+
+/* ===== 出題画面（単元の練習・タイムアタック）：スマホ基準 =====
+   画面の高さいっぱいに縦に並べる。上から 終わる／問題文の欄（残りの高さ。入りきらない分は欄の中でスクロール）／正解の欄（固定の高さ）／テンキー（下に固定）。
+   高さは dvh（アドレスバーの出入りに追従）。行の高さを数値で決め、書体が違っても正解の欄の中身の高さが変わらないようにする */
+html.play body{min-height:0}
+html.play .wrap{height:100vh;height:100dvh;display:flex;flex-direction:column;padding-top:calc(8px + env(safe-area-inset-top));padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+html.play .top{flex:none;margin-bottom:8px}
+html.play .top .ghost{padding:8px 14px}
+html.play .q{flex:1 1 0;min-height:96px;overflow-y:auto;justify-content:flex-start;padding:10px 14px;gap:8px}
+html.play .q>*{flex:none}
+html.play .q>:first-child{margin-top:auto}
+html.play .q>:last-child{margin-bottom:auto}
+html.play svg.fig{flex:1 1 0;min-height:60px} /* 低い画面では図から縮める。答えの欄を押し出さないため */
+html.play .fb{flex:none;height:96px;min-height:0;margin:6px 0}
+html.play .fb .msg{line-height:1.3}
+html.play .fb .sol{line-height:1.5}
+html.play .fb .exp{line-height:1.2}
+.fb .sol.steps{display:inline-block;text-align:left}
+html.play .keys{flex:none}
+html.play .key{height:48px;height:clamp(44px,6.6dvh,58px)}
+@media (min-width:700px){html.play .key{height:68px;height:clamp(44px,6.6dvh,68px)}}
+@media (max-width:520px){html.play .wrap{padding-left:12px;padding-right:12px} html.play .keys{gap:6px}}
+.key.go .later{white-space:nowrap}
+html.skin-dot.play .fb{height:140px;padding:8px 4px}
+html.skin-dot.play .fb .msg{letter-spacing:0}
+@media (max-width:520px){
+  html.skin-dot .fb .sol.steps, html.skin-dot .fb .msg .ago{font-size:12px}
+  html.skin-dot .key.go .later{font-size:12px;text-shadow:1px 1px 0 #2c4a1a}
+  html.skin-dot .top .info.ta{font-size:12px;white-space:nowrap}
+  html.skin-dot .top .info.ta b{font-size:24px;font-weight:400}
+}
+/* 記録の書き出しと読み戻し：「記録」の欄・7日の知らせ・確かめる画面 */
+.rec{display:flex;align-items:center;gap:8px;margin-top:24px}
+.rec h2{font-size:14px;margin:0}
+.rec>div{flex:1}
+.rec .ghost,.ask .ghost{flex:none;min-height:44px;padding:0 12px;font-size:14px}
+.ask{display:flex;align-items:center;gap:8px}
+.ask span{flex:1}
+.rec-state{font-size:13px;color:var(--sub);margin:2px 0 0}
+.rec-state span{white-space:nowrap}
+.note{font-size:14px;line-height:1.7}
+.cmp{width:100%;border-collapse:collapse;font-size:14px}
+.cmp th,.cmp td{padding:8px 4px;text-align:right;font-weight:700}
+.cmp th{font-size:13px;color:var(--sub);font-weight:400}
+.cmp th[scope=row]{text-align:left}
+.cmp td{white-space:nowrap}
+.cmp tr+tr>*{border-top:1px solid var(--line)}
+#cancel{display:block;width:100%;min-height:48px;margin-top:8px}
+html.skin-dot .rec h2,html.skin-dot .rec .ghost,html.skin-dot .ask .ghost{font-size:12px}
+html.skin-dot .rec-state,html.skin-dot .note{font-size:12px;color:#f4ead2}
+html.skin-dot .cmp,html.skin-dot .cmp th{font-size:12px}
+html.skin-dot .cmp td{font-weight:400}
+/* 署名と版の印（最初の画面のいちばん下に小さく。署名は版の行のすぐ上に詰めて置く） */
+.sign,.ver{font-size:12px;color:var(--sub);text-align:center;margin:4px 0 0}
+.sign{margin-top:24px}
+html.skin-dot .sign,html.skin-dot .ver{color:#f4ead2}
+
+/* ===== 進み具合の表（■）。数学の画面と単元の練習の結果の画面（ADR-0010） ===== */
+:root{
+  --pm0:#f1f1ee; --pm0-line:#d9d9d4;                          /* まだ：うすい灰＋細い線 */
+  --pm1:#dbe6fb; --pm2:#9fbef3; --pm3:#2f6fde; --pm4:#122f6e; /* Lv 1〜3／4〜9／10〜19／20 */
+  --pm-dark:#1d1d1f; --pm-light:#fff;                         /* ■の中の数字 */
+  --pm-lv-bg:#c2410c; --pm-lv-ink:#fff; --pm-up-w:10px;       /* 印の色と、「↑」だけの印の幅 */
+  --pm-s:24px; --pm-gap:4px;                                  /* ■の高さ、横のすき間 */
+}
+html.skin-dot{
+  --pm0:#d9c9a3; --pm0-line:#c4b189;
+  --pm1:#cfe0a8; --pm2:#8fc05c; --pm3:#3f7d2a; --pm4:#1c3d12;
+  --pm-dark:#2a1d12; --pm-light:#fffaf0;
+  --pm-lv-bg:#f2c94c; --pm-lv-ink:#2a1d12; --pm-up-w:7px;
+}
+.pm-card{padding:12px 12px 10px}
+.pm-r{display:grid;grid-template-columns:6.2em repeat(9,minmax(0,var(--pm-s)));gap:var(--pm-gap);align-items:center;font-size:13px}
+.pm-r:is([aria-label="読む"],[aria-label="書く"]){grid-template-columns:3em repeat(5,minmax(0,var(--pm-s)))} /* 国語 */
+.pm-r+.pm-r{margin-top:8px} /* 印が上の行の■に触れない広さ */
+.pm-g{font-weight:700;white-space:nowrap}
+.pm-c{position:relative;height:var(--pm-s);border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums;background:var(--pm-bg);color:var(--pm-ink)}
+.pm-c>b{font-weight:inherit}
+.pm-c.b0{--pm-bg:var(--pm0);box-shadow:inset 0 0 0 1px var(--pm0-line)}
+.pm-c.b1{--pm-bg:var(--pm1);--pm-ink:var(--pm-dark)}
+.pm-c.b2{--pm-bg:var(--pm2);--pm-ink:var(--pm-dark)}
+.pm-c.b3{--pm-bg:var(--pm3);--pm-ink:var(--pm-light)}
+.pm-c.b4{--pm-bg:var(--pm4);--pm-ink:var(--pm-light)}
+/* 印：■の上の辺にまたがる札（上へ7px出て、中へ4px入る）。矢印は、書体で幅が変わらないように CSS で描く */
+.pm-lv{position:absolute;top:-7px;right:0;height:11px;padding:0 2px;border-radius:3px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:flex-end;gap:1px;overflow:hidden;
+  font-style:normal;font-size:9px;line-height:11px;font-weight:800;letter-spacing:0;background:var(--pm-lv-bg);color:var(--pm-lv-ink);box-shadow:0 0 0 1px var(--card)}
+.pm-lv::after{content:"";flex:none;width:6px;height:7px;background:currentColor;clip-path:polygon(50% 0,100% 50%,68% 50%,68% 100%,32% 100%,32% 50%,0 50%)}
+.pm-key{display:flex;flex-wrap:wrap;gap:4px 10px;margin:10px 0 0;font-size:12px;line-height:16px;color:var(--sub)}
+.pm-key>span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.pm-key .pm-br{flex-basis:100%;height:0}
+.pm-key .pm-c{width:12px;height:12px;border-radius:3px;flex:none}
+.pm-key .pm-lv{position:static;flex:none;box-shadow:none}
+@media (min-width:521px){:root{--pm-s:30px;--pm-gap:5px}.pm-c{font-size:14px}.pm-lv{font-size:10px}}
+html.skin-dot .pm-card{padding:10px 12px 8px}
+html.skin-dot .pm-key{margin-top:8px}
+html.skin-dot .pm-r,html.skin-dot .pm-c{font-size:12px}
+html.skin-dot .pm-g,html.skin-dot .pm-c{font-weight:400}
+html.skin-dot .pm-c{border-radius:0;letter-spacing:0;box-shadow:inset -2px -2px 0 rgba(42,29,18,.16)}
+html.skin-dot .pm-c.b0{box-shadow:inset 0 0 0 1px var(--pm0-line)}
+html.skin-dot .pm-lv{border-radius:0;font-size:12px;font-weight:400;padding:0 1px;box-shadow:0 0 0 1px #2a1d12}
+html.skin-dot .pm-lv::after{width:5px;height:7px;clip-path:polygon(2px 0,3px 0,3px 1px,4px 1px,4px 2px,5px 2px,5px 3px,3px 3px,3px 7px,2px 7px,2px 3px,0 3px,0 2px,1px 2px,1px 1px,2px 1px)}
+html.skin-dot .pm-key .pm-c:not(.b0){box-shadow:none}
+html.skin-dot .pm-key .pm-lv{margin:0 1px}
+@media (max-width:360px){
+  :root{--pm-gap:3px}
+  html:not(.skin-dot){--pm-up-w:8px}
+  .pm-card{padding-left:8px;padding-right:8px}
+  html.skin-dot .pm-card{padding-left:5px;padding-right:5px}
+  .pm-r,.pm-c{font-size:12px}
+  .pm-lv{padding:0 1px}
+}
+/* 動き：結果の画面で1回だけ。時刻は下の行の棒（main.js の animateBars）に合わせる。
+   0.3秒：「↑」が出る。初めて経験値が入った■は、同時に「まだ」から今の数字と色に替わる。
+   1.05秒：レベルが上がった■だけ、「↑」が左へ広がって「Lv↑」になる。1.25秒：数字と色が前のレベルから今のレベルへ替わる。1.45秒で終わり */
+.pm-c[data-from]::before{content:attr(data-from);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--pm-from-ink);opacity:0}
+.pm-c.f1{--pm-from:var(--pm1);--pm-from-ink:var(--pm-dark)}
+.pm-c.f2{--pm-from:var(--pm2);--pm-from-ink:var(--pm-dark)}
+.pm-c.f3{--pm-from:var(--pm3);--pm-from-ink:var(--pm-light)}
+@media (prefers-reduced-motion:no-preference){
+  .pm-c.fresh{animation:pm-fresh .3s ease .3s both}
+  .pm-c.fresh>b{animation:pm-new .4s linear .2s both}
+  .pm-c[data-from]{animation:pm-bg .3s ease 1.1s both}
+  .pm-c[data-from]::before{animation:pm-old .4s linear 1.05s both}
+  .pm-c[data-from]>b{animation:pm-new .4s linear 1.05s both}
+  .pm-c>.pm-lv{animation:pm-lv .4s cubic-bezier(.2,.8,.3,1) .3s both}
+  .pm-c.lvup>.pm-lv{animation:pm-lv .4s cubic-bezier(.2,.8,.3,1) .3s both,pm-wide .4s ease 1.05s both}
+  html.skin-dot .pm-c.fresh,html.skin-dot .pm-c[data-from],html.skin-dot .pm-c>.pm-lv{animation-timing-function:steps(3,end)}
+}
+@keyframes pm-bg{from{background-color:var(--pm-from)}}
+@keyframes pm-fresh{from{background-color:var(--pm0);box-shadow:inset 0 0 0 1px var(--pm0-line)}} /* 「まだ」（.b0）の姿から */
+@keyframes pm-old{0%,49.9%{opacity:1}50%,100%{opacity:0}}
+@keyframes pm-new{0%,49.9%{opacity:0}50%,100%{opacity:1}}
+@keyframes pm-lv{from{opacity:0;transform:translateY(5px)}}
+/* 始めはすき間を広げ、隠している「Lv」の端が左の余白に見えないようにする */
+@keyframes pm-wide{from{max-width:var(--pm-up-w);gap:3px}to{max-width:30px}}
+
+/* ===== 国語の画面・ツッコミトレーニング =====
+   画面の中身を <div class="tk"> で包む。ここの決まりはすべて .tk の中だけに効き、ほかの画面には効かない。
+   .top・.ghost・.primary・.card・.warn・.btns は上の部品をそのまま使い、置き方だけを足す */
+.tk{
+  --tk-soft:#dbe6fb; --tk-soft-line:#c3d5f7;   /* 自分の吹き出し */
+  --tk-ok:#1a7f50; --tk-ng:var(--sub); --tk-key:var(--accent);
+  --tk-rank:#f1dfcc; --tk-rank-ink:#7a4516;    /* 段の印（ブロンズ） */
+  --tk-press:#ececea; --tk-focus:var(--accent);
+  --tk-talk:17px; --tk-talk-lh:1.55;           /* 会話の吹き出し */
+  --tk-opt:16px; --tk-opt-lh:1.4;              /* 選択肢 */
+  max-width:560px;margin:0 auto;font-size:16px;line-height:1.55;overflow-wrap:anywhere;line-break:strict;
+}
+.tk *{min-width:0}
+.tk :focus-visible{outline:3px solid var(--tk-focus);outline-offset:2px}
+.tk .ghost{flex:none;min-height:44px;padding:9px 14px;font-size:15px}
+.tk .primary{line-height:1.4;padding:15px;font-size:18px;text-align:center}
+.tk .btns{margin:0}
+.tk .btns .primary{flex:1.4}
+.tk .btns .ghost{flex:1}
+
+/* 段の印（ブロンズ） */
+.tk-rank{display:inline-block;padding:2px 12px;border-radius:99px;background:var(--tk-rank);color:var(--tk-rank-ink);font-weight:700;font-size:14px;white-space:nowrap}
+
+/* 押せるカード（デイリートレーニング・ツッコミトレーニング・ブロンズ・ゴールド・マスター） */
+.tk-pick{display:block;width:100%;margin:0 0 10px;padding:16px;text-align:left;line-height:inherit}
+.tk-pick:active{background:var(--tk-press)}
+.tk-pick:disabled{background:none;color:var(--sub);pointer-events:none}
+.tk-name{display:block;font-size:20px;font-weight:700}
+.tk-sub{display:block;font-size:13px;color:var(--sub)}
+.tk-pick .tk-lv{margin-top:10px}
+.tk-pick>.tk-lv:first-child{margin-top:0}
+.tk-pick .primary{margin-top:12px;padding:13px}
+
+/* レベルと棒 */
+.tk-lv{display:block}
+.tk-lv-head{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.tk-num{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tk-lv-head>:last-child:not(:first-child){margin-left:auto}
+.tk-plus{color:var(--tk-key);font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tk-tag{padding:2px 10px;border-radius:99px;background:var(--accent);color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
+.tk-track{display:flex;height:12px;margin:6px 0;border-radius:6px;overflow:hidden;background:#efefec}
+.tk-track .seg{height:100%;background:var(--bar)}
+.tk-track .seg.gain{background:var(--gain)}
+
+/* 会話の速さ */
+.tk-speed{border:0;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr 1fr 1.35fr;gap:6px;font-size:13px}
+.tk-speed legend{padding:0;margin-bottom:6px;color:var(--sub)}
+.tk-speed label{position:relative}
+.tk-speed input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.tk-speed span{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);white-space:nowrap}
+.tk-speed input:checked+span{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.tk-speed input:focus-visible+span{outline:3px solid var(--tk-focus);outline-offset:2px}
+@media (max-width:350px){.tk-speed{grid-template-columns:1fr 1fr}}
+
+/* 回答中：いちばん上の段（終わる・何問目・段の印） */
+.tk .tk-bar{display:grid;grid-template-columns:1fr auto 1fr;justify-items:start;margin-bottom:8px}
+.tk-bar .tk-rank{justify-self:end}
+
+/* 吹き出し。相手は左（名前つき）、自分は .me で右 */
+.tk-say{display:flex;flex-direction:column;align-items:flex-start;margin:0 0 10px}
+.tk-who{font-size:13px;line-height:1.55;color:var(--sub);margin:0 4px 2px}
+.tk-say p{margin:0;max-width:88%;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:4px 16px 16px 16px;font-size:var(--tk-talk);line-height:var(--tk-talk-lh)}
+.tk-say.me{align-items:flex-end}
+.tk-say.me p{background:var(--tk-soft);border-color:var(--tk-soft-line);border-radius:16px 4px 16px 16px}
+
+/* 選択肢（A〜E） */
+.tk-opts{display:grid;gap:8px;margin-top:20px}
+.tk-opt{display:grid;grid-template-columns:22px 1fr;align-items:center;width:100%;min-height:52px;padding:8px 14px 8px 12px;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:var(--tk-opt);line-height:var(--tk-opt-lh)}
+.tk-opt:active{background:var(--tk-press)}
+.tk-opt b{color:var(--tk-key)}
+
+/* 答えの欄 */
+.tk-ans{padding:14px 16px;margin:16px 0 12px}
+.tk-ans p{margin:0}
+.tk-verdict{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:18px;line-height:1.3;font-weight:700;color:var(--tk-ng)}
+.tk-verdict.ok{color:var(--tk-ok)}
+.tk-mark{font-weight:700;font-size:22px;line-height:1}
+.ok>.tk-mark{font-size:18px}
+.tk-right{padding-bottom:6px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.tk-right>.tk-sub{margin-bottom:6px}
+.tk-right .tk-say,.tk-back .tk-say{margin-bottom:6px}
+.tk-right .tk-say:not(.me) p,.tk-back .tk-say:not(.me) p{background:var(--bg)}
+.tk-right .tk-say p{font-size:15px;padding:7px 12px}
+.tk-ans .tk-type{font-weight:700;font-size:20px;line-height:1.35;margin-bottom:4px}
+.tk-ans .tk-memo{margin-top:8px}
+.tk-memo{font-size:13px;color:var(--sub)}
+
+/* 結果 */
+.tk-sum{text-align:center;margin:8px 0 16px;font-size:17px;color:var(--sub)}
+.tk-sum .tk-rank{display:block;width:fit-content;margin:0 auto 8px}
+.tk-sum b{font-size:44px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.tk-grow{margin:16px 0;padding:12px 14px}
+.tk-grow .tk-lv-head{min-height:38px}
+.tk-list{list-style:none;margin:0;padding:0 14px}
+.tk-list li+li{border-top:1px solid var(--line)}
+.tk-list summary{display:grid;grid-template-columns:28px 1fr 16px;align-items:center;min-height:48px;padding:8px 0;line-height:1.4;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.tk-list summary::-webkit-details-marker{display:none}
+.tk-list .tk-mark{justify-self:center}
+.tk-list .ok .tk-mark{color:var(--tk-ok)}
+.tk-line{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 10px;padding-right:6px}
+.tk-line .tk-sub{display:inline}
+.tk-line .tk-memo{flex-basis:100%}
+.tk-arw{width:9px;height:9px;border:solid var(--sub);border-width:0 2px 2px 0;transform:rotate(45deg);justify-self:center;margin-top:-4px}
+[open]>summary>.tk-arw{transform:rotate(-135deg);margin-top:4px}
+.tk-back{padding:4px 0 14px}
+.tk-back .tk-say p{font-size:13px;padding:6px 10px}
+.tk-back .tk-note{margin:8px 0 0;font-size:13px}
+
+/* 動き。.tk-pop は、いま出した吹き出し・選択肢・答えの欄にだけ付ける。棒の伸びは width を画面の側で動かす（数学の .seg と同じ） */
+@media (prefers-reduced-motion:no-preference){
+  .tk-pop{animation:tk-pop .22s ease-out}
+  .tk-tag{animation:tk-tag .45s ease-out both}
+  html.skin-dot .tk-pop,html.skin-dot .tk-tag{animation-timing-function:steps(3,end)}
+}
+@keyframes tk-pop{from{opacity:0;transform:translateY(6px)}}
+@keyframes tk-tag{0%{opacity:0;transform:scale(.6)}60%{opacity:1;transform:scale(1.15)}}
+
+/* ----- ドット。字は12pxの倍数。土の上の字は明るい色＋濃い縁取り、カードの上の字は濃い色で縁取り無し ----- */
+html.skin-dot .tk{
+  --tk-soft:#cfe0a8; --tk-soft-line:#2a1d12;
+  --tk-ok:#2f6420; --tk-ng:#2a1d12; --tk-key:#2f6420;
+  --tk-rank:#d9a066; --tk-rank-ink:#2a1d12;
+  --tk-press:#ffd86b; --tk-focus:#ffd86b;
+  --tk-talk:12px; --tk-talk-lh:20px;           /* 会話と選択肢の字の大きさ（ユーザーが画像で選んだ） */
+  --tk-opt:var(--tk-talk); --tk-opt-lh:var(--tk-talk-lh);
+  font-size:12px;
+}
+html.skin-dot .tk .ghost{font-size:12px}
+html.skin-dot .tk .primary,html.skin-dot .tk-speed input:checked+span{text-shadow:1px 0 0 #2c4a1a,-1px 0 0 #2c4a1a,0 1px 0 #2c4a1a,0 -1px 0 #2c4a1a,2px 2px 0 #2c4a1a}
+html.skin-dot .tk-rank{border:2px solid #2a1d12;border-radius:0;padding:2px 8px;font-size:12px;font-weight:400;text-shadow:none}
+html.skin-dot .tk-pick{padding:12px;border:2px solid #1A2464}
+html.skin-dot .tk-pick:active{background:var(--tk-press)}
+html.skin-dot .tk-pick:disabled{background:#d6d6d6;border-color:var(--ng);color:var(--sub)}
+html.skin-dot .tk-name,html.skin-dot .tk-num,html.skin-dot .tk-plus{font-size:24px;font-weight:400}
+html.skin-dot .tk-name{line-height:32px}
+html.skin-dot .tk-sub,html.skin-dot .tk-memo,html.skin-dot .tk-who{font-size:12px}
+html.skin-dot .tk-plus{color:#7a5200}
+html.skin-dot .tk-tag{border:2px solid #2a1d12;border-radius:0;padding:2px 6px;background:#f2c94c;color:#2a1d12;font-size:12px;font-weight:400}
+html.skin-dot .tk-track{height:18px;background:#3d3d3d var(--tex-stone);background-size:48px 48px;border:3px solid #2a1d12;border-radius:0}
+html.skin-dot .tk-track .seg{background:#5d9b3a var(--tex-grass);background-size:48px 48px}
+html.skin-dot .tk-track .seg.gain{background:#f2c94c var(--tex-gold);background-size:48px 48px}
+html.skin-dot .tk-speed{font-size:12px}
+html.skin-dot .tk-speed legend{color:#f4ead2}
+html.skin-dot .tk-speed span{background:#efe3c6;border:2px solid #1A2464;border-radius:0;color:#2a1d12;text-shadow:none}
+html.skin-dot .tk-speed input:checked+span{background:#5d9b3a;color:#fff;font-weight:400}
+html.skin-dot .tk-who{color:#f4ead2}
+html.skin-dot .tk-say p{max-width:94%;padding:8px 10px;border:3px solid #2a1d12;border-radius:0;color:#2a1d12;text-shadow:none}
+html.skin-dot .tk-say:not(.me) p{background:#efe3c6}
+html.skin-dot .tk-opt{padding:8px 10px;grid-template-columns:24px 1fr;border:2px solid #1A2464;border-radius:0;color:#2a1d12;text-shadow:none}
+html.skin-dot .tk-opt b{font-weight:400}
+html.skin-dot .tk-ans{padding:12px}
+html.skin-dot .tk-verdict{font-size:24px;font-weight:400;color:var(--tk-ng)}
+html.skin-dot .tk-verdict.ok{color:var(--tk-ok)}
+html.skin-dot .tk-mark{font-size:36px;line-height:24px;font-weight:400} /* × の字は小さいので大きく */
+html.skin-dot .ok .tk-mark{font-size:24px}
+html.skin-dot .tk-right,html.skin-dot .tk-list li+li{border-color:#2a1d12}
+html.skin-dot .tk-right .tk-who,html.skin-dot .tk-back .tk-who{color:var(--sub)}
+html.skin-dot .tk-right .tk-say p,html.skin-dot .tk-back .tk-say p{padding:6px 8px;border-width:2px}
+html.skin-dot .tk-right .tk-say:not(.me) p,html.skin-dot .tk-back .tk-say:not(.me) p{background:#fffaf0}
+html.skin-dot .tk-right .tk-say p,html.skin-dot .tk-ans .tk-note{font-size:var(--tk-talk);line-height:var(--tk-talk-lh)}
+html.skin-dot .tk-ans .tk-type{font-size:24px;line-height:32px;font-weight:400}
+html.skin-dot .tk-sum{font-size:24px;color:#f4ead2}
+html.skin-dot .tk-sum b{font-size:48px;font-weight:400;color:#f4ead2;text-shadow:3px 0 0 #2a1d12,-3px 0 0 #2a1d12,0 3px 0 #2a1d12,0 -3px 0 #2a1d12}
+html.skin-dot .tk-grow,html.skin-dot .tk-list{padding-left:12px;padding-right:12px}
+html.skin-dot .tk-list summary{grid-template-columns:32px 1fr 16px}
+html.skin-dot .tk-list .tk-mark{justify-self:start}
+html.skin-dot .tk-line b{font-size:24px;line-height:32px;font-weight:400}
+html.skin-dot .tk-arw{width:12px;height:6px;margin:0;border:0;background:#2a1d12;transform:none;clip-path:polygon(0 0,12px 0,12px 2px,10px 2px,10px 4px,8px 4px,8px 6px,4px 6px,4px 4px,2px 4px,2px 2px,0 2px)}
+html.skin-dot [open]>summary>.tk-arw{margin:0;transform:rotate(180deg)}
+html.skin-dot .tk-back .tk-say p,html.skin-dot .tk-back .tk-note{font-size:12px;line-height:20px}
+@media (max-width:350px){ /* 幅320で「ツッコミトレーニング」の見出しを1行に収める */
+  html.skin-dot .tk .top h1{letter-spacing:0;white-space:nowrap}
+  html.skin-dot .tk .top:not(.tk-bar) .ghost{padding-left:8px;padding-right:8px}
+}
+
+/* ===== 国語の画面・ツッコミトレーニング：動きのために足した分 ===== */
+/* 読み上げだけに出す字 */
+.tk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* 回答中：下や横の空きも含めて、画面のどこを押しても .tk が受ける（iPhone の Safari は cursor:pointer の要素で click を出す） */
+.tk-live{position:relative;z-index:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.tk-live::before{content:"";position:fixed;inset:0;z-index:-1}
+/* 画面を動かすとき、ホームバーや切り欠きに隠れないところで止める */
+.tk-say,.tk-opts,.tk #next{scroll-margin-bottom:env(safe-area-inset-bottom)}
+.tk-ans{scroll-margin-top:env(safe-area-inset-top)}
+
+/* 国語の画面と国語のデイリートレーニングの問題の画面：描き直し・書体の到着・答えたあとの入れ替わりで、ブラウザが画面の位置をひとりでに合わせ直さないようにする */
+.tk-japanese,.tk-quiz{overflow-anchor:none}
+/* 国語の画面の単元の行。形は数学と同じで、字だけスタンダードの下限の13pxに上げる（stories/tsukkomi.md の品質の制約） */
+html:not(.skin-dot) .tk .row :is(.lv,.v){font-size:13px}
+/* ===== 国語のデイリートレーニングの問題の画面 ===== */
+.tk-quiz{--tk-ng:#b5482f}
+.tk-meta{display:flex;flex-wrap:wrap;gap:0 1em;margin:0 0 2px;font-size:13px;color:var(--sub)}
+.tk-read{margin:4px 0 14px;font-size:17px;line-height:1.75}
+.tk-read p{margin:0}
+.tk-read p+p{margin-top:10px}
+.tk-read b{display:block;font-size:13px;color:var(--sub)}
+.tk-ask{margin:0;font-size:18px;line-height:1.45;font-weight:700}
+.tk-quiz .tk-opts{margin-top:16px}
+.tk-quiz .tk-verdict{margin:16px 0 0;font-size:20px}
+.tk-whys{list-style:none;margin:12px 0;padding:0;display:grid;gap:8px}
+.tk-whys li{padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.45}
+.tk-whys li.mine{border:2px solid var(--tk-ng)}
+.tk-whys li.ok{border:2px solid var(--tk-ok)}
+.tk-whys em{display:block;font-style:normal;font-weight:700;font-size:13px;color:var(--tk-ng)}
+.tk-whys .ok em{color:var(--tk-ok)}
+.tk-whys strong{display:grid;grid-template-columns:22px 1fr;font-weight:600}
+.tk-why{margin-top:2px;font-size:15px;color:var(--sub)}
+.tk #next .later{display:block;font-size:13px;font-weight:400}
+/* ドット：文章と問いは、続きの紙の枠に載せる */
+html.skin-dot .tk-meta{font-size:12px;color:#f4ead2}
+html.skin-dot .tk-read,html.skin-dot .tk-ask,html.skin-dot .tk-quiz .tk-verdict,html.skin-dot .tk-whys li{background:#efe3c6;border:3px solid #2a1d12;color:#2a1d12;text-shadow:none;font-size:12px;line-height:20px}
+html.skin-dot .tk-read{margin-bottom:0;padding:10px 12px;border-bottom:0}
+html.skin-dot .tk-read b,html.skin-dot .tk-whys em{font-size:12px;font-weight:400}
+html.skin-dot .tk-ask{padding:10px 12px;background:#fffaf0;font-weight:400}
+html.skin-dot .tk-quiz .tk-verdict{padding:6px 12px;font-size:24px;line-height:32px;color:var(--tk-ng)}
+html.skin-dot .tk-quiz .tk-verdict.ok{color:var(--tk-ok)}
+html.skin-dot .tk-whys li{padding:8px 10px;border-radius:0}
+html.skin-dot .tk-whys li:not(.ok,.mine){border:2px solid #1A2464}
+html.skin-dot .tk-whys li.ok{border-color:var(--tk-ok)}
+html.skin-dot .tk-whys strong,html.skin-dot .tk-whys b{font-weight:400}
+html.skin-dot .tk-why{font-size:12px;color:var(--sub)}
+html.skin-dot .tk #next .later{font-size:12px}
